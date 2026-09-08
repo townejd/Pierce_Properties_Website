@@ -11,8 +11,8 @@ function Footer() {
         <div className='w-full md:w-1/5 mb-8 md:mb-0'>
             <h3 className='text-white text-lg font-bold mb-4'>Navigation</h3>
             <ul className='flex flex-col gap-2 text-gray-400'>
-                <a className='hover:text-white' href="#Header">Home</a>
-                <a className='hover:text-white' href="#Properties">Properties</a>
+                <a className='cursor-pointer hover:text-white' onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Home</a>
+                <a className='cursor-pointer hover:text-white' onClick={() => window.scrollTo({ top: document.getElementById('Properties').offsetTop, behavior: 'smooth' })}>Properties</a>
             </ul>
         </div>
         <div>
