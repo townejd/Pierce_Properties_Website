@@ -1,5 +1,4 @@
 import React from 'react'
-import { assets } from '../assets/assets'
 
 function Footer() {
   return (
@@ -20,7 +19,7 @@ function Footer() {
         </div>
       </div>
       <div className='border-t border-gray-700 py-4 mt-10 text-center text-gray-500'>
-        Copyright 2025 © Pierce Properties. All rights reserved.
+        Copyright 2026 © Pierce Properties. All rights reserved.
       </div>
     </div>
   )
